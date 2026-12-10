@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi cuenta | Salud Express</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="img/Logo.png" alt="Logo Salud Express">
+                <span>Salud Express</span>
+            </a>
+
+            <nav class="nav">
+                <a href="index.html">Inicio</a>
+                <a href="medicamentos.html">Medicamentos</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="cuenta.html" class="active">Mi cuenta</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="cuenta-intro">
+            <h1>Bienvenido a Salud Express</h1>
+            <p>Ingresa a tu cuenta para continuar disfrutando de nuestros servicios.</p>
+        </section>
+
+        <section class="cuenta-seccion">
+            <div class="cuenta-card">
+                <h2>Iniciar sesión</h2>
+                <p>Ingresa tus datos para acceder a tu cuenta.</p>
+
+                <form>
+                    <div class="cuenta-grupo">
+                        <label for="correo-cuenta">Correo electrónico</label>
+                        <input
+                            type="email"
+                            id="correo-cuenta"
+                            name="correo"
+                            placeholder="ejemplo@correo.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="cuenta-grupo">
+                        <label for="clave-cuenta">Contraseña</label>
+                        <input
+                            type="password"
+                            id="clave-cuenta"
+                            name="clave"
+                            placeholder="Ingresa tu contraseña"
+                            required
+                        >
+                    </div>
+
+                    <button type="button">Ingresar</button>
+                </form>
+
+                <p class="cuenta-registro">
+                    ¿Todavía no tienes una cuenta?
+                    <a href="#registro">Crear cuenta</a>
+                </p>
+            </div>
+
+            <div class="registro-card" id="registro">
+                <h2>¿Eres nuevo en Salud Express?</h2>
+                <p>
+                    Crea una cuenta para consultar nuestros productos
+                    y facilitar tus futuras compras.
+                </p>
+                <a href="#formulario-registro" class="cuenta-enlace">
+                    Registrarme
+                </a>
+            </div>
+
+            <div class="cuenta-card" id="formulario-registro">
+                <h2>Crear una cuenta</h2>
+                <p>Completa tus datos para registrarte.</p>
+
+                <form>
+                    <div class="cuenta-grupo">
+                        <label for="nombre-cuenta">Nombre completo</label>
+                        <input
+                            type="text"
+                            id="nombre-cuenta"
+                            name="nombre"
+                            placeholder="Escribe tu nombre"
+                            required
+                        >
+                    </div>
+
+                    <div class="cuenta-grupo">
+                        <label for="correo-registro">Correo electrónico</label>
+                        <input
+                            type="email"
+                            id="correo-registro"
+                            name="correo-registro"
+                            placeholder="ejemplo@correo.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="cuenta-grupo">
+                        <label for="clave-registro">Crear contraseña</label>
+                        <input
+                            type="password"
+                            id="clave-registro"
+                            name="clave-registro"
+                            placeholder="Crea una contraseña"
+                            required
+                        >
+                    </div>
+
+                    <button type="button">Crear cuenta</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2026 Salud Express. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

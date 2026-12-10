@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Salud Express</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="img/Logo.png" alt="Salud Express">
+                <span>Salud Express</span>
+            </a>
+
+            <nav class="nav">
+                <a href="index.html">Inicio</a>
+                <a href="medicamentos.html">Medicamentos</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="contacto.html" class="active">Contacto</a>
+                <a href="cuenta.html">Mi cuenta</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <p class="eyebrow">Queremos escucharte</p>
+                <h1>Contáctanos</h1>
+                <p>Conoce más sobre Salud Express y comunícate con nosotros.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container contact-layout">
+
+                <article class="about-card">
+                    <h2>Sobre Salud Express</h2>
+                    <p>
+                        Salud Express es una propuesta de farmacia virtual
+                        que busca facilitar la consulta de medicamentos
+                        y productos de cuidado personal.
+                    </p>
+                    <p>
+                        La interfaz contempla opciones de entrega a domicilio,
+                        recogida en local y consulta de información sobre
+                        los productos.
+                    </p>
+
+                    <div class="contact-info">
+                        <h3>Información de contacto</h3>
+                        <p><strong>Correo:</strong> contacto@saludexpress.com</p>
+                        <p><strong>Horario:</strong> Lunes a sábado</p>
+                        <p><strong>Atención:</strong> Consulta de productos y servicios</p>
+                    </div>
+                </article>
+
+                <section class="contact-form-card">
+                    <h2>Envíanos un mensaje</h2>
+                    <p>Completa los siguientes campos.</p>
+
+                    <form>
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo</label>
+                            <input
+                                type="text"
+                                id="nombre"
+                                name="nombre"
+                                placeholder="Escribe tu nombre"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="correo">Correo electrónico</label>
+                            <input
+                                type="email"
+                                id="correo"
+                                name="correo"
+                                placeholder="ejemplo@correo.com"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea
+                                id="mensaje"
+                                name="mensaje"
+                                rows="5"
+                                placeholder="¿Cómo podemos ayudarte?"
+                                required
+                            ></textarea>
+                        </div>
+
+                        <button class="btn btn-primary" type="button">
+                            Enviar mensaje
+                        </button>
+                    </form>
+
+                    <p class="form-note">
+                        Formulario de demostración: todavía no envía mensajes.
+                    </p>
+                </section>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Salud Express. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
